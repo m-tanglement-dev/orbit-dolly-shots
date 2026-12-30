@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+id = "orbit_dolly_shots"
+version = "1.0.0"
+name = "Orbit and Dolly Shots"
+tagline = "Frame your subject and add an orbit, dolly or crane shot"
+maintainer = "Tanglement <support@tanglement.ai>"
+type = "add-on"
+website = "https://tanglement.ai/orbit-dolly-shots/"
+tags = ["Camera", "Animation"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Tanglement"]
