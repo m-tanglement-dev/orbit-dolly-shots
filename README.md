@@ -1,5 +1,7 @@
 # How do I make the camera orbit an object in Blender?
 
+**Pictures and the free download: [Orbit and Dolly Shots](https://tanglement.ai/orbit-dolly-shots/?utm_source=github&utm_medium=readme&utm_campaign=places-1231).**
+
 **Orbit and Dolly Shots** is a free add-on for Blender 4.2 and later. Select an object and press **Orbit**, **Dolly In** or **Crane Up**: you get a new camera that frames the object and moves around it.
 
 ![A desk lamp in three frames each of an orbit, a dolly in and a crane up](docs/orbit-dolly-crane.jpg)
@@ -36,4 +38,4 @@ AI-Assisted. Created by a professional software engineer with AI assistance.
 
 ---
 
-[Orbit and Dolly Shots on tanglement.ai](https://tanglement.ai/orbit-dolly-shots/?utm_source=github&utm_medium=readme&utm_campaign=traffic-1229); the paid Camera Moves add-on adds moves for a camera you already have, stacked like modifiers (10 moves $19, all 52 $39).
+[Orbit and Dolly Shots on tanglement.ai](https://tanglement.ai/orbit-dolly-shots/?utm_source=github&utm_medium=readme&utm_campaign=traffic-1229); the paid Camera Moves add-on adds moves for a camera you already have, stacked like modifiers (10 moves $14, all 52 $25).
