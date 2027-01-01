@@ -2,8 +2,6 @@
 
 **New Year's Eve Special: one free copy of each of 632 downloads, the first to claim it gets it: [tanglement.ai/first-one-free](https://tanglement.ai/first-one-free/?utm_source=github&utm_medium=readme&utm_campaign=nye)**
 
-> **New Year's Special:** the first person to claim one of our Blender add-ons gets it free, Camera Shake, Light Manager and Many Cameras at Once among them. One free copy of each, no card, only an e-mail address: **[claim one](https://tanglement.ai/first-one-free/?utm_source=github&utm_medium=board&utm_campaign=nye)**. We make them; if a code is already taken, pick another item.
-
 **Pictures and the free download: [Orbit and Dolly Shots](https://tanglement.ai/orbit-dolly-shots/?utm_source=github&utm_medium=readme&utm_campaign=places-1231).**
 
 **Orbit and Dolly Shots** is a free add-on for Blender 4.2 and later. Select an object and press **Orbit**, **Dolly In** or **Crane Up**: you get a new camera that frames the object and moves around it.
