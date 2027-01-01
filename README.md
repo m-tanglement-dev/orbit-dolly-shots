@@ -1,6 +1,6 @@
 # How do I make the camera orbit an object in Blender?
 
-**New Year's Eve Special: one free copy of each of 632 downloads, the first to claim it gets it: [tanglement.ai/first-one-free](https://tanglement.ai/first-one-free/?utm_source=github&utm_medium=readme&utm_campaign=nye)**
+**New Year's Eve Special: one free copy of each download, the first to claim it gets it: [tanglement.ai/first-one-free](https://tanglement.ai/first-one-free/?utm_source=github&utm_medium=readme&utm_campaign=nye)**
 
 **Pictures and the free download: [Orbit and Dolly Shots](https://tanglement.ai/orbit-dolly-shots/?utm_source=github&utm_medium=readme&utm_campaign=places-1231).**
 
